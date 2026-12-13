@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unidub"
+version = "0.1.0"
+description = "Semantic-spatial candidate nomination and selective replacement for visual grounding"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["torch>=2.1", "numpy>=1.23"]
+
+[tool.setuptools]
+packages = ["unidub"]

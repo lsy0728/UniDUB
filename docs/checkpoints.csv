@@ -1,0 +1,7 @@
+host,sha256,epoch,seed,training_epochs,candidate_dim,text_dim,filename
+Grounding DINO,634081bee50e5c9822341319e9ec5a6fae4ddf2cb103dfbdc6be8e9027084406,6,42,6,256,256,best.pth
+PIZA,f35d3e67ddeea74fee2c98a41e8dc96760e72262907be5c8625da18bbba807de,5,812126271,5,256,256,epoch_5.pth
+MDETR,ba950776f5ae2f1400ee6afac8a1537f7b8b090acd9fc8999109441fb7397db1,25,42,60,64,64,BEST_checkpoint.pth
+GAgent-cand.,2ba96cbf09ddfcebc678067fe8fe812c95394b7d8d685257180ba5ba2351091a,-1,0,30,27,27,best.pt
+PC²F,fcb56a4754151f4d1f98c8b4a3c40a01b34894e12beb9b73441a912d55627643,69,42,70,256,256,checkpoint.pth
+PropVG,791d41e541517563c4b4de1678daf324dcc9432a4d6a227c054bff04f14ad02a,15,6666,20,256,256,det_best.pth
